@@ -239,6 +239,8 @@ flowchart LR
 
 **公众号：代码炒家阿凯**
 
+**官方网站：[www.atick.shop](https://www.atick.shop)**
+
 <table>
   <tr>
     <td align="center" width="50%">
